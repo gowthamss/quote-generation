@@ -1,0 +1,37 @@
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.Python
+build/
+develop-eggs/
+dist/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS-specific
+desktop.ini
